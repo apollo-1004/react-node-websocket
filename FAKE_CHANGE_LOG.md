@@ -6,3 +6,4 @@
 2019-09-08 15:27:41 +0000 - Implemented role-based access control
 2019-09-08 15:58:00 +0000 - Fixed issue with infinite loop in algorithm
 2019-09-11 08:27:10 +0000 - Refactored JavaScript code for better modularity
+2019-09-11 16:57:46 +0000 - Fixed issue with file permissions
