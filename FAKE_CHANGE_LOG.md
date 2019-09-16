@@ -7,3 +7,4 @@
 2019-09-08 15:58:00 +0000 - Fixed issue with infinite loop in algorithm
 2019-09-11 08:27:10 +0000 - Refactored JavaScript code for better modularity
 2019-09-11 16:57:46 +0000 - Fixed issue with file permissions
+2019-09-16 13:56:38 +0000 - Refactored code to adhere to PEP 8 guidelines
