@@ -10,3 +10,4 @@
 2019-09-16 13:56:38 +0000 - Refactored code to adhere to PEP 8 guidelines
 2019-09-16 13:32:32 +0000 - Fixed broken integration tests
 2019-09-16 12:33:34 +0000 - Refactored code for better code organization
+2019-09-20 11:28:25 +0000 - Added logging for debugging purposes
