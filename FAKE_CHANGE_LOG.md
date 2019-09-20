@@ -11,3 +11,4 @@
 2019-09-16 13:32:32 +0000 - Fixed broken integration tests
 2019-09-16 12:33:34 +0000 - Refactored code for better code organization
 2019-09-20 11:28:25 +0000 - Added logging for debugging purposes
+2019-09-20 11:48:06 +0000 - Fixed issue with file downloads
