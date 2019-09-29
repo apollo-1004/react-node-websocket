@@ -17,3 +17,4 @@
 2019-09-24 09:32:47 +0000 - Fixed issue with file downloads
 2019-09-29 12:25:52 +0000 - Implemented email verification for user registration
 2019-09-29 12:43:02 +0000 - Added support for web sockets
+2019-09-29 14:46:36 +0000 - Fixed broken integration tests
