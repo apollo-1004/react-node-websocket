@@ -15,3 +15,4 @@
 2019-09-21 16:01:52 +0000 - Fixed bug in user session management
 2019-09-24 19:45:04 +0000 - Refactored code for better code organization
 2019-09-24 09:32:47 +0000 - Fixed issue with file downloads
+2019-09-29 12:25:52 +0000 - Implemented email verification for user registration
