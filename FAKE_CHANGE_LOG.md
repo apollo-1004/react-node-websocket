@@ -18,3 +18,4 @@
 2019-09-29 12:25:52 +0000 - Implemented email verification for user registration
 2019-09-29 12:43:02 +0000 - Added support for web sockets
 2019-09-29 14:46:36 +0000 - Fixed broken integration tests
+2019-09-29 09:19:23 +0000 - Fixed XSS vulnerability
