@@ -20,3 +20,4 @@
 2019-09-29 14:46:36 +0000 - Fixed broken integration tests
 2019-09-29 09:19:23 +0000 - Fixed XSS vulnerability
 2019-09-30 11:19:30 +0000 - Added support for webhooks
+2019-09-30 20:48:13 +0000 - Fixed issue with timezone conversion
