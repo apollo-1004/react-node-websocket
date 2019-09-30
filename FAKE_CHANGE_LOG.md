@@ -19,3 +19,4 @@
 2019-09-29 12:43:02 +0000 - Added support for web sockets
 2019-09-29 14:46:36 +0000 - Fixed broken integration tests
 2019-09-29 09:19:23 +0000 - Fixed XSS vulnerability
+2019-09-30 11:19:30 +0000 - Added support for webhooks
