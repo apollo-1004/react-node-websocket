@@ -21,3 +21,4 @@
 2019-09-29 09:19:23 +0000 - Fixed XSS vulnerability
 2019-09-30 11:19:30 +0000 - Added support for webhooks
 2019-09-30 20:48:13 +0000 - Fixed issue with timezone conversion
+2019-09-30 19:41:16 +0000 - Implemented backup and restore functionality
