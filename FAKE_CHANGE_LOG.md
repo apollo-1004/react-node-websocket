@@ -28,3 +28,4 @@
 2019-10-04 15:55:08 +0000 - Implemented two-factor authentication
 2019-10-04 16:56:33 +0000 - Resolved compatibility issues with Python 3.9
 2019-10-05 17:43:43 +0000 - Refactored JavaScript code for better modularity
+2019-10-05 17:57:54 +0000 - Refactored code to adhere to PEP 8 guidelines
