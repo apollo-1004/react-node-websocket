@@ -30,3 +30,4 @@
 2019-10-05 17:43:43 +0000 - Refactored JavaScript code for better modularity
 2019-10-05 17:57:54 +0000 - Refactored code to adhere to PEP 8 guidelines
 2019-10-05 18:15:22 +0000 - Implemented pagination for large datasets
+2019-10-07 13:44:52 +0000 - Added support for Docker deployment
