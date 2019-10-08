@@ -33,3 +33,4 @@
 2019-10-07 13:44:52 +0000 - Added support for Docker deployment
 2019-10-08 08:13:55 +0000 - Fixed broken integration tests
 2019-10-08 15:07:13 +0000 - Fixed issue with infinite loop in algorithm
+2019-10-08 12:03:52 +0000 - Implemented backup and restore functionality
