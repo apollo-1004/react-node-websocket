@@ -35,3 +35,4 @@
 2019-10-08 15:07:13 +0000 - Fixed issue with infinite loop in algorithm
 2019-10-08 12:03:52 +0000 - Implemented backup and restore functionality
 2019-10-12 11:48:47 +0000 - Refactored database queries
+2019-10-12 20:21:22 +0000 - Fixed memory leak issue
