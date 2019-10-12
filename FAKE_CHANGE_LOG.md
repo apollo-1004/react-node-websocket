@@ -36,3 +36,4 @@
 2019-10-08 12:03:52 +0000 - Implemented backup and restore functionality
 2019-10-12 11:48:47 +0000 - Refactored database queries
 2019-10-12 20:21:22 +0000 - Fixed memory leak issue
+2019-10-12 20:06:20 +0000 - Added support for Docker deployment
