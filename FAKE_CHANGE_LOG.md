@@ -37,3 +37,4 @@
 2019-10-12 11:48:47 +0000 - Refactored database queries
 2019-10-12 20:21:22 +0000 - Fixed memory leak issue
 2019-10-12 20:06:20 +0000 - Added support for Docker deployment
+2019-10-12 08:02:20 +0000 - Fixed issue with file permissions
