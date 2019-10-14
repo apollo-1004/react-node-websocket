@@ -39,3 +39,4 @@
 2019-10-12 20:06:20 +0000 - Added support for Docker deployment
 2019-10-12 08:02:20 +0000 - Fixed issue with file permissions
 2019-10-14 19:05:46 +0000 - Updated dependencies to latest versions
+2019-10-14 12:25:41 +0000 - Added support for Docker deployment
