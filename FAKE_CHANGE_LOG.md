@@ -41,3 +41,4 @@
 2019-10-14 19:05:46 +0000 - Updated dependencies to latest versions
 2019-10-14 12:25:41 +0000 - Added support for Docker deployment
 2019-10-17 16:25:05 +0000 - Fixed XSS vulnerability
+2019-10-18 16:33:23 +0000 - Implemented feature toggle functionality
