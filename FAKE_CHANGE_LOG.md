@@ -43,3 +43,4 @@
 2019-10-17 16:25:05 +0000 - Fixed XSS vulnerability
 2019-10-18 16:33:23 +0000 - Implemented feature toggle functionality
 2019-10-18 20:00:32 +0000 - Fixed issue with file downloads
+2019-10-18 10:39:35 +0000 - Fixed issue with file permissions
