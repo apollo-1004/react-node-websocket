@@ -44,3 +44,4 @@
 2019-10-18 16:33:23 +0000 - Implemented feature toggle functionality
 2019-10-18 20:00:32 +0000 - Fixed issue with file downloads
 2019-10-18 10:39:35 +0000 - Fixed issue with file permissions
+2019-10-19 16:48:14 +0000 - Implemented email verification for user registration
