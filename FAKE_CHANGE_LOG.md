@@ -47,3 +47,4 @@
 2019-10-19 16:48:14 +0000 - Implemented email verification for user registration
 2019-10-19 15:43:28 +0000 - Fixed issue with data validation
 2019-10-21 17:02:43 +0000 - Implemented new UI design
+2019-10-22 08:46:18 +0000 - Refactored code for better code organization
