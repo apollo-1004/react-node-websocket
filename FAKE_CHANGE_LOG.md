@@ -49,3 +49,4 @@
 2019-10-21 17:02:43 +0000 - Implemented new UI design
 2019-10-22 08:46:18 +0000 - Refactored code for better code organization
 2019-10-22 11:35:55 +0000 - Implemented client-side validation for forms
+2019-10-22 14:59:03 +0000 - Updated error messages for clarity
