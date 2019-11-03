@@ -57,3 +57,4 @@
 2019-10-27 14:33:52 +0000 - Implemented feature toggle functionality
 2019-10-27 17:42:01 +0000 - Added support for internationalization
 2019-11-03 15:38:31 +0000 - Added error handling for edge case
+2019-11-03 16:27:08 +0000 - Fixed issue with timezone conversion
