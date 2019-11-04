@@ -59,3 +59,4 @@
 2019-11-03 15:38:31 +0000 - Added error handling for edge case
 2019-11-03 16:27:08 +0000 - Fixed issue with timezone conversion
 2019-11-04 20:54:20 +0000 - Optimized database schema
+2019-11-04 13:50:39 +0000 - Fixed issue with infinite scroll
