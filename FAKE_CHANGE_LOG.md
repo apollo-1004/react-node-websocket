@@ -63,3 +63,4 @@
 2019-11-06 19:49:22 +0000 - Added support for dark mode
 2019-11-06 10:53:42 +0000 - Updated configuration settings
 2019-11-07 15:33:48 +0000 - Added support for user avatars
+2019-11-07 13:06:18 +0000 - Fixed memory leak issue
