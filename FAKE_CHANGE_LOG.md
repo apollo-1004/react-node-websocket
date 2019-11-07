@@ -62,3 +62,4 @@
 2019-11-04 13:50:39 +0000 - Fixed issue with infinite scroll
 2019-11-06 19:49:22 +0000 - Added support for dark mode
 2019-11-06 10:53:42 +0000 - Updated configuration settings
+2019-11-07 15:33:48 +0000 - Added support for user avatars
