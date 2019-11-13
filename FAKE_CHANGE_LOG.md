@@ -68,3 +68,4 @@
 2019-11-10 11:01:30 +0000 - Updated error messages for clarity
 2019-11-11 09:55:02 +0000 - Resolved compatibility issues with Python 3.9
 2019-11-13 18:16:54 +0000 - Refactored error handling logic
+2019-11-13 20:37:54 +0000 - Fixed issue with infinite loop in algorithm
